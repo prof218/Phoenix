@@ -1,0 +1,22 @@
+{
+  "name": "glp1-eligibility",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "start": "npm run start --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "test:e2e": "npm run test:e2e --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "db:generate": "npm run db:generate --workspace=@glp1/api",
+    "db:push": "npm run db:push --workspace=@glp1/api"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
